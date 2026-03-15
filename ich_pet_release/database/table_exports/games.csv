@@ -1,0 +1,16 @@
+﻿game_id,game_name,category,developer,publisher,country,release_year,genre,platform,price,downloads,rating,rating_count,source_id,notes
+1,Black Myth Wukong,china_culture,Game Science,Game Science,China,2024.0,Action RPG,Steam,59.99,,4.8275,1195521.0,2358720,中国神话文化游戏
+2,Naraka Bladepoint,china_culture,24 Entertainment,NetEase Games ,China,2021.0,Action Battle Royale,Steam,0.0,,3.6735,298155.0,1203220,武侠文化
+3,Total War Three Kingdoms,china_culture,"CREATIVE ASSEMBLY, Feral Interactive (Mac), Feral Interactive (Linux)","SEGA, Feral Interactive (Mac), Feral Interactive (Linux)",United Kingdom,2019.0,Strategy,Steam,59.99,,4.1109,92364.0,779340,三国文化
+4,Genshin Impact,china_culture,COGNOSPHERE PTE. LTD.,COGNOSPHERE PTE. LTD.,China,2020.0,Open-world Action RPG,GooglePlay,0.0,127239971.0,3.4927092,5089964.0,com.miHoYo.GenshinImpact,全球文化融合
+5,Honor of Kings,china_culture,Level Infinite,Level Infinite,China,2024.0,MOBA,GooglePlay,0.0,76171713.0,4.334233,1699504.0,com.levelinfinite.sgameGlobal,中国历史英雄
+6,My Talking Tom,light_pet,Outfit7 Limited,Outfit7 Limited,Slovenia,2013.0,Virtual Pet,GooglePlay,0.0,1271704723.0,4.2675505,17561908.0,com.outfit7.mytalkingtomfree,宠物养成
+7,My Talking Angela,light_pet,Outfit7 Limited,Outfit7 Limited,Slovenia,2014.0,Virtual Pet,GooglePlay,0.0,1024528489.0,4.104909,14034652.0,com.outfit7.mytalkingangelafree,宠物养成
+8,Tamagotchi,light_pet,BANDAI NAMCO Entertainment Europe,BANDAI NAMCO Entertainment Europe,Japan,2018.0,Virtual Pet,GooglePlay,0.0,11866165.0,4.061578,83937.0,eu.bandainamcoent.mytamagotchiforever,经典虚拟宠物
+9,Animal Crossing Pocket Camp,light_pet,"Nintendo Co., Ltd.","Nintendo Co., Ltd.",Japan,2024.0,Life Simulation,GooglePlay,19.99,416937.0,4.151515,9921.0,com.nintendo.zasa,生活模拟；原 Pocket Camp 包已不可用，回退到现行 Pocket Camp Complete 包 com.nintendo.zasa。
+10,Pou,light_pet,Zakeh,Zakeh,Lebanon,2012.0,Virtual Pet,GooglePlay,0.0,1061381395.0,4.2687087,11609418.0,me.pou.app,宠物养成
+11,Desktop Pet,light_pet,,,Unknown,,Desktop Companion,Steam,,,,,,桌宠类
+12,Roblox,ugc_platform,Roblox Corporation,Roblox Corporation,United States,2014.0,UGC Sandbox Platform,GooglePlay,0.0,1476851582.0,4.252676,47941970.0,com.roblox.client,UGC游戏平台
+13,Minecraft,ugc_platform,Mojang,Mojang,Sweden,2011.0,Sandbox,GooglePlay,6.99,82150973.0,4.3298016,5599567.0,com.mojang.minecraftpe,UGC创造游戏
+14,VRChat,ugc_platform,VRChat Inc.,VRChat Inc.,United States,2017.0,Social UGC Platform,Steam,0.0,,3.7673,258350.0,438100,UGC虚拟社交
+15,The Sims 4,ugc_platform,Maxis,Electronic Arts,United States,2020.0,Life Simulation,Steam,0.0,,4.3423,190470.0,1222670,UGC创作社区

@@ -1,0 +1,16 @@
+﻿monetization_id,game_id,monetization_type,has_skin_store,has_gacha,has_subscription,has_ugc_market,avg_skin_price
+1,1,premium,0,0,0,0,
+2,2,free_to_play_cosmetic,1,0,0,0,12.0
+3,3,premium_dlc,0,0,0,0,
+4,4,gacha,1,1,1,0,20.0
+5,5,free_to_play_cosmetic,1,1,0,0,12.0
+6,6,free_to_play_ads_iap,1,0,0,0,3.0
+7,7,free_to_play_ads_iap,1,0,0,0,3.0
+8,8,free_to_play_ads_iap,1,0,0,0,2.0
+9,9,premium_mobile,0,0,0,0,
+10,10,free_to_play_ads_iap,1,0,0,0,2.0
+11,11,premium,0,0,0,0,
+12,12,ugc_market,1,0,1,1,5.0
+13,13,premium_marketplace,1,0,0,1,4.0
+14,14,subscription_cosmetic,0,0,1,0,
+15,15,premium_dlc,0,0,0,0,

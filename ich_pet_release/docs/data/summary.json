@@ -1,0 +1,30 @@
+{
+  "game_count": 15,
+  "review_count": 37347,
+  "categories": [
+    "china_culture",
+    "light_pet",
+    "ugc_platform"
+  ],
+  "platforms": [
+    "GooglePlay",
+    "Steam"
+  ],
+  "games": [
+    "Animal Crossing Pocket Camp",
+    "Black Myth Wukong",
+    "Desktop Pet",
+    "Genshin Impact",
+    "Honor of Kings",
+    "Minecraft",
+    "My Talking Angela",
+    "My Talking Tom",
+    "Naraka Bladepoint",
+    "Pou",
+    "Roblox",
+    "Tamagotchi",
+    "The Sims 4",
+    "Total War Three Kingdoms",
+    "VRChat"
+  ]
+}

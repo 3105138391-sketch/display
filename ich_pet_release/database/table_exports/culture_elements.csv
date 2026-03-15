@@ -1,0 +1,16 @@
+﻿culture_id,game_id,culture_origin,culture_type,has_architecture,has_costume,has_music,has_history,has_mythology
+1,1,China,Chinese mythology,1,1,1,0,1
+2,2,China,Wuxia and martial arts,1,1,1,0,1
+3,3,China,Three Kingdoms history,1,1,1,1,0
+4,4,China and global fantasy,Hybrid fantasy worldbuilding,1,1,1,0,1
+5,5,China,Chinese historical heroes,1,1,1,1,0
+6,6,,,0,1,0,0,0
+7,7,,,0,1,0,0,0
+8,8,Japan,Virtual pet culture,0,1,0,0,0
+9,9,Japan,Slice-of-life simulation,1,1,1,0,0
+10,10,,,0,1,0,0,0
+11,11,,,0,0,0,0,0
+12,12,Global,User-generated culture,0,1,0,0,0
+13,13,Global,Creative sandbox culture,1,1,1,0,0
+14,14,Global,Virtual social culture,1,1,1,0,0
+15,15,Global,Life simulation culture,1,1,1,0,0

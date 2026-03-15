@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: game-design-db-dash
+    runtime: python
+    plan: free
+    rootDir: 小挑2/ich_pet_release
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server --chdir app --bind 0.0.0.0:$PORT

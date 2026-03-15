@@ -1,0 +1,323 @@
+{
+  "database_path": "/Users/yunyun/Desktop/项目/小挑2/ich_pet_release/database/game_design_db.sqlite",
+  "tables": {
+    "games": {
+      "row_count": 15,
+      "columns": [
+        "game_id",
+        "game_name",
+        "category",
+        "developer",
+        "publisher",
+        "country",
+        "release_year",
+        "genre",
+        "platform",
+        "price",
+        "downloads",
+        "rating",
+        "rating_count",
+        "source_id",
+        "notes"
+      ],
+      "sample_preview": [
+        {
+          "game_id": 1,
+          "game_name": "Black Myth Wukong",
+          "category": "china_culture",
+          "developer": "Game Science",
+          "publisher": "Game Science",
+          "country": "China",
+          "release_year": 2024.0,
+          "genre": "Action RPG",
+          "platform": "Steam",
+          "price": 59.99,
+          "downloads": "",
+          "rating": 4.8275,
+          "rating_count": 1195521.0,
+          "source_id": "2358720",
+          "notes": "中国神话文化游戏"
+        },
+        {
+          "game_id": 2,
+          "game_name": "Naraka Bladepoint",
+          "category": "china_culture",
+          "developer": "24 Entertainment",
+          "publisher": "NetEase Games ",
+          "country": "China",
+          "release_year": 2021.0,
+          "genre": "Action Battle Royale",
+          "platform": "Steam",
+          "price": 0.0,
+          "downloads": "",
+          "rating": 3.6735,
+          "rating_count": 298155.0,
+          "source_id": "1203220",
+          "notes": "武侠文化"
+        },
+        {
+          "game_id": 3,
+          "game_name": "Total War Three Kingdoms",
+          "category": "china_culture",
+          "developer": "CREATIVE ASSEMBLY, Feral Interactive (Mac), Feral Interactive (Linux)",
+          "publisher": "SEGA, Feral Interactive (Mac), Feral Interactive (Linux)",
+          "country": "United Kingdom",
+          "release_year": 2019.0,
+          "genre": "Strategy",
+          "platform": "Steam",
+          "price": 59.99,
+          "downloads": "",
+          "rating": 4.1109,
+          "rating_count": 92364.0,
+          "source_id": "779340",
+          "notes": "三国文化"
+        }
+      ]
+    },
+    "reviews": {
+      "row_count": 37347,
+      "columns": [
+        "review_id",
+        "game_id",
+        "platform",
+        "review_text",
+        "rating",
+        "likes",
+        "review_date",
+        "language",
+        "sentiment_score",
+        "source_item_id",
+        "source_lookup_value"
+      ],
+      "sample_preview": [
+        {
+          "review_id": 1,
+          "game_id": 1,
+          "platform": "Steam",
+          "review_text": "Amazing game!",
+          "rating": 5.0,
+          "likes": 0,
+          "review_date": "2026-03-15",
+          "language": "english",
+          "sentiment_score": 1.0,
+          "source_item_id": "220706328",
+          "source_lookup_value": "2358720"
+        },
+        {
+          "review_id": 2,
+          "game_id": 1,
+          "platform": "Steam",
+          "review_text": "difficult",
+          "rating": 5.0,
+          "likes": 0,
+          "review_date": "2026-03-15",
+          "language": "english",
+          "sentiment_score": 1.0,
+          "source_item_id": "220705745",
+          "source_lookup_value": "2358720"
+        },
+        {
+          "review_id": 3,
+          "game_id": 1,
+          "platform": "Steam",
+          "review_text": "Yes",
+          "rating": 5.0,
+          "likes": 0,
+          "review_date": "2026-03-15",
+          "language": "english",
+          "sentiment_score": 1.0,
+          "source_item_id": "220702800",
+          "source_lookup_value": "2358720"
+        }
+      ]
+    },
+    "game_mechanics": {
+      "row_count": 15,
+      "columns": [
+        "mechanic_id",
+        "game_id",
+        "has_pet_system",
+        "has_ugc",
+        "has_trading",
+        "has_ai_generation",
+        "has_story",
+        "has_multiplayer",
+        "has_collection",
+        "has_customization"
+      ],
+      "sample_preview": [
+        {
+          "mechanic_id": 1,
+          "game_id": 1,
+          "has_pet_system": 0,
+          "has_ugc": 0,
+          "has_trading": 0,
+          "has_ai_generation": 0,
+          "has_story": 1,
+          "has_multiplayer": 0,
+          "has_collection": 1,
+          "has_customization": 1
+        },
+        {
+          "mechanic_id": 2,
+          "game_id": 2,
+          "has_pet_system": 0,
+          "has_ugc": 0,
+          "has_trading": 0,
+          "has_ai_generation": 0,
+          "has_story": 0,
+          "has_multiplayer": 1,
+          "has_collection": 1,
+          "has_customization": 1
+        },
+        {
+          "mechanic_id": 3,
+          "game_id": 3,
+          "has_pet_system": 0,
+          "has_ugc": 0,
+          "has_trading": 0,
+          "has_ai_generation": 0,
+          "has_story": 1,
+          "has_multiplayer": 1,
+          "has_collection": 0,
+          "has_customization": 0
+        }
+      ]
+    },
+    "culture_elements": {
+      "row_count": 15,
+      "columns": [
+        "culture_id",
+        "game_id",
+        "culture_origin",
+        "culture_type",
+        "has_architecture",
+        "has_costume",
+        "has_music",
+        "has_history",
+        "has_mythology"
+      ],
+      "sample_preview": [
+        {
+          "culture_id": 1,
+          "game_id": 1,
+          "culture_origin": "China",
+          "culture_type": "Chinese mythology",
+          "has_architecture": 1,
+          "has_costume": 1,
+          "has_music": 1,
+          "has_history": 0,
+          "has_mythology": 1
+        },
+        {
+          "culture_id": 2,
+          "game_id": 2,
+          "culture_origin": "China",
+          "culture_type": "Wuxia and martial arts",
+          "has_architecture": 1,
+          "has_costume": 1,
+          "has_music": 1,
+          "has_history": 0,
+          "has_mythology": 1
+        },
+        {
+          "culture_id": 3,
+          "game_id": 3,
+          "culture_origin": "China",
+          "culture_type": "Three Kingdoms history",
+          "has_architecture": 1,
+          "has_costume": 1,
+          "has_music": 1,
+          "has_history": 1,
+          "has_mythology": 0
+        }
+      ]
+    },
+    "monetization": {
+      "row_count": 15,
+      "columns": [
+        "monetization_id",
+        "game_id",
+        "monetization_type",
+        "has_skin_store",
+        "has_gacha",
+        "has_subscription",
+        "has_ugc_market",
+        "avg_skin_price"
+      ],
+      "sample_preview": [
+        {
+          "monetization_id": 1,
+          "game_id": 1,
+          "monetization_type": "premium",
+          "has_skin_store": 0,
+          "has_gacha": 0,
+          "has_subscription": 0,
+          "has_ugc_market": 0,
+          "avg_skin_price": ""
+        },
+        {
+          "monetization_id": 2,
+          "game_id": 2,
+          "monetization_type": "free_to_play_cosmetic",
+          "has_skin_store": 1,
+          "has_gacha": 0,
+          "has_subscription": 0,
+          "has_ugc_market": 0,
+          "avg_skin_price": 12.0
+        },
+        {
+          "monetization_id": 3,
+          "game_id": 3,
+          "monetization_type": "premium_dlc",
+          "has_skin_store": 0,
+          "has_gacha": 0,
+          "has_subscription": 0,
+          "has_ugc_market": 0,
+          "avg_skin_price": ""
+        }
+      ]
+    },
+    "ugc_features": {
+      "row_count": 15,
+      "columns": [
+        "ugc_id",
+        "game_id",
+        "has_creation_tools",
+        "has_mod_support",
+        "has_marketplace",
+        "creator_percentage",
+        "ugc_ratio"
+      ],
+      "sample_preview": [
+        {
+          "ugc_id": 1,
+          "game_id": 1,
+          "has_creation_tools": 0,
+          "has_mod_support": 0,
+          "has_marketplace": 0,
+          "creator_percentage": 0.0,
+          "ugc_ratio": 0.0
+        },
+        {
+          "ugc_id": 2,
+          "game_id": 2,
+          "has_creation_tools": 0,
+          "has_mod_support": 0,
+          "has_marketplace": 0,
+          "creator_percentage": 0.0,
+          "ugc_ratio": 0.0
+        },
+        {
+          "ugc_id": 3,
+          "game_id": 3,
+          "has_creation_tools": 0,
+          "has_mod_support": 1,
+          "has_marketplace": 0,
+          "creator_percentage": 0.05,
+          "ugc_ratio": 0.1
+        }
+      ]
+    }
+  }
+}

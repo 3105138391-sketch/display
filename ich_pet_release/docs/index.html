@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Design DB</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body>
+    <div class="page">
+      <section class="hero card">
+        <div>
+          <div class="eyebrow">Game Design DB</div>
+          <h1>游戏数据库在线展示</h1>
+          <p>
+            适配 GitHub Pages 的静态版本。基于 15 款游戏、37,347 条评论，支持筛选、图表浏览和评论检索。
+          </p>
+        </div>
+        <div class="filters">
+          <label>类别</label>
+          <select id="categoryFilter">
+            <option value="">全部</option>
+          </select>
+          <label>平台</label>
+          <select id="platformFilter">
+            <option value="">全部</option>
+          </select>
+          <label>游戏</label>
+          <select id="gameFilter">
+            <option value="">全部</option>
+          </select>
+          <label>评论关键词</label>
+          <input id="keywordInput" type="text" placeholder="例如 story / bug / culture" />
+          <button id="resetBtn">重置筛选</button>
+        </div>
+      </section>
+
+      <section class="metrics">
+        <div class="metric card">
+          <span>游戏数</span>
+          <strong id="metricGames">-</strong>
+        </div>
+        <div class="metric card">
+          <span>评论数</span>
+          <strong id="metricReviews">-</strong>
+        </div>
+        <div class="metric card">
+          <span>平均商店评分</span>
+          <strong id="metricRating">-</strong>
+        </div>
+        <div class="metric card">
+          <span>UGC 游戏数</span>
+          <strong id="metricUgc">-</strong>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card panel">
+          <h2>各游戏评论量</h2>
+          <div id="reviewCountChart" class="chart"></div>
+        </div>
+        <div class="card panel">
+          <h2>商店评分 vs 评论情感</h2>
+          <div id="ratingSentimentChart" class="chart"></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card panel">
+          <h2>设计机制矩阵</h2>
+          <div id="mechanicsChart" class="chart"></div>
+        </div>
+        <div class="card panel">
+          <h2>商业模式分布</h2>
+          <div id="monetizationChart" class="chart"></div>
+        </div>
+      </section>
+
+      <section class="card panel">
+        <div class="section-header">
+          <h2>游戏主表</h2>
+          <span id="gamesCountHint"></span>
+        </div>
+        <div class="table-wrap">
+          <table id="gamesTable">
+            <thead>
+              <tr>
+                <th>游戏</th>
+                <th>类别</th>
+                <th>国家</th>
+                <th>类型</th>
+                <th>平台</th>
+                <th>商店评分</th>
+                <th>评分数</th>
+                <th>评论数</th>
+                <th>变现</th>
+                <th>UGC占比</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card panel">
+        <div class="section-header">
+          <h2>评论预览</h2>
+          <span id="reviewsCountHint"></span>
+        </div>
+        <div class="table-wrap">
+          <table id="reviewsTable">
+            <thead>
+              <tr>
+                <th>游戏</th>
+                <th>类别</th>
+                <th>平台</th>
+                <th>评分</th>
+                <th>点赞</th>
+                <th>日期</th>
+                <th>情感</th>
+                <th>评论</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+  </html>
